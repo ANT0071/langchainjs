@@ -17,7 +17,7 @@
   "license": "ISC",
   "dependencies": {
     "@mswjs/interceptors": "^0.39.2",
-    "cookie": "^1.0.2",
+    "cookie": "^0.7.0",
     "deep-equal": "^2.2.3"
   },
   "peerDependencies": {
